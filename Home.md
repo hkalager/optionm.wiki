@@ -31,5 +31,6 @@ Figure 2 calculates the proportion of in-the-money (profitable) and out-of-money
 ![Image 2](https://github.com/hkalager/optionm/blob/main/fig2_in_out_by_type.png)
 
 Figure 3 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) derivates by type (call/put option) averaged across a calendar year:
+
 ![Image 3](https://github.com/hkalager/optionm/blob/main/fig3_profitability.png)
 

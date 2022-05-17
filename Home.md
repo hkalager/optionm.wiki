@@ -20,8 +20,7 @@ Options can be used to protect a portfolio or speculate. The latter is the prima
 
 Note: Selection of top 100 firms by market cap is solely to ensure liquidity. 
 
-# Findings
-To be completed. 
+# Buy-side results
 Figure 1 compares three computed values for each contract averaged across a calendar year:
 
 ![Image 1](https://github.com/hkalager/optionm/blob/main/fig1_ratios.png)

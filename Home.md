@@ -16,20 +16,29 @@ I compare implied volatility as priced in option contracts with historical reali
 Options can be used to protect a portfolio or speculate. The latter is the primal focus here. 
 
 # How?
-30-day standard option contracts by dates and type (call/put) are obtained from OptionMetrics. These records are then matched with the CRSP dataset and those records with a non-matching CUSIP dropped. Then, I use CRSP market data (price + shares outstanding) to calculate market capitalisation for each firm as of the last trading day before a calendar year. Next, the top 100 firms by market cap are selected and studied for their call and put options. 
+30-day standard option contracts by dates and type (call/put) are obtained from OptionMetrics. These records are then matched with the CRSP dataset and those records with a non-matching CUSIP dropped. Then, I use CRSP market data (price + shares outstanding) to calculate market capitalisation for each firm as of the last trading day before a calendar year. Next, the top 100 firms by market cap are selected and studied for their call and put options. The study period for all figures is 2001 to 2020.
 
 Note: Selection of top 100 firms by market cap is solely to ensure liquidity. 
 
 # Buy-side results
-Figure 1 compares three computed values for each contract averaged across a calendar year:
+The average annualised gain to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.75% for 2001 - 2020.
 
-![Image 1](https://github.com/hkalager/optionm/blob/main/fig1_ratios.png)
+Figure 1 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
-Figure 2 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) derivates by type (call/put option) averaged across a calendar year:
+![Image 1](https://github.com/hkalager/optionm/blob/main/fig2_in_out_by_type.png)
 
-![Image 2](https://github.com/hkalager/optionm/blob/main/fig2_in_out_by_type.png)
+Figure 2 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
-Figure 3 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) derivates by type (call/put option) averaged across a calendar year:
+![Image 2](https://github.com/hkalager/optionm/blob/main/fig3_profitability.png)
 
-![Image 3](https://github.com/hkalager/optionm/blob/main/fig3_profitability.png)
 
+# Sell-side results
+The average annualised gain to SELL CALL is -0.14% for 2001 - 2020. The average annualised gain to SELL PUT is 6.07% for 2001 - 2020.
+
+Figure 3 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for SELLING derivates by type (call/put option) averaged across a calendar year:
+
+![Image 3](https://github.com/hkalager/optionm/blob/main/fig4_sell_in_out_by_type.png)
+
+Figure 4 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for SELLING derivates by type (call/put option) averaged across a calendar year:
+
+![Image 4](https://github.com/hkalager/optionm/blob/main/fig5_sell_profitability.png)

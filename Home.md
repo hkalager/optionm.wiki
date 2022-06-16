@@ -1,5 +1,7 @@
 Welcome to the optionm wiki!
 
+Coming soon: _analysis of longer-term standard options (60, 91, 122, 152, 182, 273, and 365 days)_
+
 # What?
 This repository investigates several aspects of investing in standard 100-shares at-the-money call and put options with 30 calendar days maturity. 
 

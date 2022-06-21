@@ -2,12 +2,12 @@ Welcome to the optionm wiki!
 
 
 # What?
-This repository investigates several aspects of investing in standard 100-shares at-the-money call and put options with 30/60/91/182/365 calendar days maturity. 
+This repository investigates several aspects of investing in standard 100-shares at-the-money call and put options with 30/91/182/365 calendar days maturity. 
 
-For each contract (standard 30/60/91/182/365 -day at-the-money call/put), the following attributes are computed:
+For each contract (standard 30/91/182/365 -day at-the-money call/put), the following attributes are computed:
 * implied volatility as obtained from OptionMetrics;
-* historical realised volatility computed as the sum of squared daily close-to-close returns over 30/60/91/182/365  days prior to the contract;
-* forward-looking realised volatility computed as the sum of squared daily close-to-close returns over 30/60/91/182/365  days prior from the contract to the expiry date;
+* historical realised volatility computed as the sum of squared daily close-to-close returns over 30/91/182/365  days prior to the contract;
+* forward-looking realised volatility computed as the sum of squared daily close-to-close returns over 30/91/182/365  days prior from the contract to the expiry date;
 * realised forward price calculated as the closing price at the expiry date of the contract.
 
 
@@ -23,9 +23,9 @@ Note: Selection of top 100 firms by market cap is solely to ensure liquidity.
 
 # Implied/realised volatility with different maturity
 
-The image set here presents dynamics of different ratios over time for different maturity ranging from 30 to 365 days (`h=30/60/91/182/365`) 
+The image set here presents dynamics of different ratios over time for different maturity ranging from 30 to 365 days (`h=30/91/182/365`) 
 
-![subf 1](https://github.com/hkalager/optionm/blob/main/ratio_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/ratio_h60.png) ![subf 21](https://github.com/hkalager/optionm/blob/main/ratio_h91.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/ratio_h182.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/ratio_h365.png)
+![subf 1](https://github.com/hkalager/optionm/blob/main/ratio_h30.png) ![subf 21](https://github.com/hkalager/optionm/blob/main/ratio_h91.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/ratio_h182.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/ratio_h365.png)
 
 
 
@@ -34,12 +34,12 @@ The average annualised gain to BUY CALL is 0.14% for 2001 - 2020. The average an
 
 Image set 2 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
-![subf 1](https://github.com/hkalager/optionm/blob/main/buy_prop_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/buy_prop_h60.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_prop_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/buy_prop_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_prop_h365.png)
+![subf 1](https://github.com/hkalager/optionm/blob/main/buy_prop_h30.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_prop_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/buy_prop_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_prop_h365.png)
 
 
 Image set 3 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
-![subf 1](https://github.com/hkalager/optionm/blob/main/buy_ret_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/buy_ret_h60.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_ret_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/buy_ret_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_ret_h365.png)
+![subf 1](https://github.com/hkalager/optionm/blob/main/buy_ret_h30.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_ret_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/buy_ret_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_ret_h365.png)
 
 
 # Sell-side results

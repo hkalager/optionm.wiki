@@ -22,6 +22,17 @@ Options can be used to protect a portfolio or speculate. The latter is the prima
 
 Note: Selection of top 100 firms by market cap is solely to ensure liquidity. 
 
+
+# Implied/realised volatility with different maturity
+
+Figure 1 presents dynamics of different ratios over time for different maturity (`h`) ranging from 30 to 365 days
+
+![subf 1](https://github.com/hkalager/optionm/blob/main/ratio_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/ratio_h60.png)
+
+![subf 3](https://github.com/hkalager/optionm/blob/main/ratio_h182.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/ratio_h365.png)
+
+
+
 # Buy-side results
 The average annualised gain to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.75% for 2001 - 2020.
 

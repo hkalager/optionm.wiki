@@ -30,7 +30,13 @@ The image set here presents dynamics of different ratios over time for different
 
 
 # Buy-side results
-The average annualised gain to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.75% for 2001 - 2020.
+The average annualised gain for `h=30` to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.83% for 2001 - 2020.
+
+The average annualised gain for `h=91` to BUY CALL is 1.8% for 2001 - 2020. The average annualised gain to BUY PUT is -4.1% for 2001 - 2020.
+
+The average annualised gain for `h=182` to BUY CALL is 2.81% for 2001 - 2020. The average annualised gain to BUY PUT is -3.55% for 2001 - 2020.
+
+The average annualised gain for `h=365` to BUY CALL is 4.23% for 2001 - 2020. The average annualised gain to BUY PUT is -3.1% for 2001 - 2020.
 
 Image set 2 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 

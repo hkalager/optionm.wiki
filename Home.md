@@ -1,14 +1,13 @@
 Welcome to the optionm wiki!
 
-Coming soon: _analysis of longer-term standard options (60, 91, 122, 152, 182, 273, and 365 days)_
 
 # What?
-This repository investigates several aspects of investing in standard 100-shares at-the-money call and put options with 30 calendar days maturity. 
+This repository investigates several aspects of investing in standard 100-shares at-the-money call and put options with 30/60/91/182/365 calendar days maturity. 
 
-For each contract (standard 30-day at-the-money call/put), the following attributes are computed:
+For each contract (standard 30/60/91/182/365 -day at-the-money call/put), the following attributes are computed:
 * implied volatility as obtained from OptionMetrics;
-* historical realised volatility computed as the sum of squared daily close-to-close returns over 30 days prior to the contract;
-* forward-looking realised volatility computed as the sum of squared daily close-to-close returns over 30 days prior from the contract to the expiry date;
+* historical realised volatility computed as the sum of squared daily close-to-close returns over 30/60/91/182/365  days prior to the contract;
+* forward-looking realised volatility computed as the sum of squared daily close-to-close returns over 30/60/91/182/365  days prior from the contract to the expiry date;
 * realised forward price calculated as the closing price at the expiry date of the contract.
 
 
@@ -18,16 +17,15 @@ I compare implied volatility as priced in option contracts with historical reali
 Options can be used to protect a portfolio or speculate. The latter is the primal focus here. 
 
 # How?
-30-day standard option contracts by dates and type (call/put) are obtained from OptionMetrics. These records are then matched with the CRSP dataset and those records with a non-matching CUSIP dropped. Then, I use CRSP market data (price + shares outstanding) to calculate market capitalisation for each firm as of the last trading day before a calendar year. Next, the top 100 firms by market cap are selected and studied for their call and put options. The study period for all figures is 2001 to 2020.
+30/60/91/182/365 -day standard option contracts by dates and type (call/put) are obtained from OptionMetrics. These records are then matched with the CRSP dataset and those records with a non-matching CUSIP dropped. Then, I use CRSP market data (price + shares outstanding) to calculate market capitalisation for each firm as of the last trading day before a calendar year. Next, the top 100 firms by market cap are selected and studied for their call and put options. The study period for all figures is 2001 to 2020.
 
 Note: Selection of top 100 firms by market cap is solely to ensure liquidity. 
 
-
 # Implied/realised volatility with different maturity
 
-Figure 1 presents dynamics of different ratios over time for different maturity (`h`) ranging from 30 to 365 days
+The image set here presents dynamics of different ratios over time for different maturity ranging from 30 to 365 days (`h=30/60/91/182/365`) 
 
-![subf 1](https://github.com/hkalager/optionm/blob/main/ratio_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/ratio_h60.png)
+![subf 1](https://github.com/hkalager/optionm/blob/main/ratio_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/ratio_h60.png) ![subf 21](https://github.com/hkalager/optionm/blob/main/ratio_h91.png)
 
 ![subf 3](https://github.com/hkalager/optionm/blob/main/ratio_h182.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/ratio_h365.png)
 
@@ -36,13 +34,18 @@ Figure 1 presents dynamics of different ratios over time for different maturity 
 # Buy-side results
 The average annualised gain to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.75% for 2001 - 2020.
 
-Figure 1 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
+Image set 2 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
-![Image 1](https://github.com/hkalager/optionm/blob/main/fig2_in_out_by_type.png)
+![subf 1](https://github.com/hkalager/optionm/blob/main/buy_prop_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/buy_prop_h60.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_prop_h91.png)
 
-Figure 2 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
+![subf 4](https://github.com/hkalager/optionm/blob/main/buy_prop_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_prop_h365.png)
 
-![Image 2](https://github.com/hkalager/optionm/blob/main/fig3_profitability.png)
+
+Image set 3 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
+
+![subf 1](https://github.com/hkalager/optionm/blob/main/buy_ret_h30.png) ![subf 2](https://github.com/hkalager/optionm/blob/main/buy_ret_h60.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_ret_h91.png)
+
+![subf 4](https://github.com/hkalager/optionm/blob/main/buy_ret_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_ret_h365.png)
 
 
 # Sell-side results

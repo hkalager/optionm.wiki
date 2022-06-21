@@ -23,38 +23,45 @@ Note: Selection of top 100 firms by market cap is solely to ensure liquidity.
 
 # Implied/realised volatility with different maturity
 
-The image set here presents dynamics of different ratios over time for different maturity ranging from 30 to 365 days (`h=30/91/182/365`) 
+Image Set here presents dynamics of different ratios over time for different maturity ranging from 30 to 365 days (`h=30/91/182/365`) 
 
 ![subf 1](https://github.com/hkalager/optionm/blob/main/ratio_h30.png) ![subf 21](https://github.com/hkalager/optionm/blob/main/ratio_h91.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/ratio_h182.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/ratio_h365.png)
 
 
 
 # Buy-side results
-The average annualised gain for `h=30` to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.83% for 2001 - 2020.
+`h=30`: The average annualised gain to BUY CALL is 0.14% for 2001 - 2020. The average annualised gain to BUY PUT is -5.83% for 2001 - 2020.
 
-The average annualised gain for `h=91` to BUY CALL is 1.8% for 2001 - 2020. The average annualised gain to BUY PUT is -4.1% for 2001 - 2020.
+`h=91`: The average annualised gain to BUY CALL is 1.8% for 2001 - 2020. The average annualised gain to BUY PUT is -4.1% for 2001 - 2020.
 
-The average annualised gain for `h=182` to BUY CALL is 2.81% for 2001 - 2020. The average annualised gain to BUY PUT is -3.55% for 2001 - 2020.
+`h=182`: The average annualised gain to BUY CALL is 2.81% for 2001 - 2020. The average annualised gain to BUY PUT is -3.55% for 2001 - 2020.
 
-The average annualised gain for `h=365` to BUY CALL is 4.23% for 2001 - 2020. The average annualised gain to BUY PUT is -3.1% for 2001 - 2020.
+`h=365`: The average annualised gain to BUY CALL is 4.23% for 2001 - 2020. The average annualised gain to BUY PUT is -3.1% for 2001 - 2020.
 
-Image set 2 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
+Image Set 2 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
 ![subf 1](https://github.com/hkalager/optionm/blob/main/buy_prop_h30.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_prop_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/buy_prop_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_prop_h365.png)
 
 
-Image set 3 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
+Image Set 3 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for BUYING derivates by type (call/put option) averaged across a calendar year:
 
 ![subf 1](https://github.com/hkalager/optionm/blob/main/buy_ret_h30.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/buy_ret_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/buy_ret_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/buy_ret_h365.png)
 
 
 # Sell-side results
-The average annualised gain to SELL CALL is -0.14% for 2001 - 2020. The average annualised gain to SELL PUT is 6.07% for 2001 - 2020.
 
-Figure 3 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for SELLING derivates by type (call/put option) averaged across a calendar year:
+`h=30`: The average annualised gain to SELL CALL is -0.14% for 2001 - 2020. The average annualised gain to SELL PUT is 6.16% for 2001 - 2020.
 
-![Image 3](https://github.com/hkalager/optionm/blob/main/fig4_sell_in_out_by_type.png)
+`h=91`: The average annualised gain to SELL CALL is -1.77% for 2001 - 2020. The average annualised gain to SELL PUT is 4.23% for 2001 - 2020.
 
-Figure 4 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for SELLING derivates by type (call/put option) averaged across a calendar year:
+`h=182`: The average annualised gain to SELL CALL is -2.77% for 2001 - 2020. The average annualised gain to SELL PUT is 3.62% for 2001 - 2020.
 
-![Image 4](https://github.com/hkalager/optionm/blob/main/fig5_sell_profitability.png)
+`h=365`: The average annualised gain to SELL CALL is -4.23% for 2001 - 2020. The average annualised gain to SELL PUT is 3.1% for 2001 - 2020.
+
+Image Set 4 calculates the proportion of in-the-money (profitable) and out-of-money(unprofitable) for SELLING derivates by type (call/put option) averaged across a calendar year:
+
+![subf 1](https://github.com/hkalager/optionm/blob/main/sell_prop_h30.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/sell_prop_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/sell_prop_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/sell_prop_h365.png)
+
+Image Set 5 calculates the profitability of buying in-the-money (profitable) and out-of-money(unprofitable) for SELLING derivates by type (call/put option) averaged across a calendar year:
+
+![subf 1](https://github.com/hkalager/optionm/blob/main/sell_ret_h30.png) ![subf 3](https://github.com/hkalager/optionm/blob/main/sell_ret_h91.png) ![subf 4](https://github.com/hkalager/optionm/blob/main/sell_ret_h182.png) ![subf 5](https://github.com/hkalager/optionm/blob/main/sell_ret_h365.png)
